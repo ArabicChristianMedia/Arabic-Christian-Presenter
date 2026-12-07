@@ -33,7 +33,7 @@ Professionally designed styles for lower thirds and full shows — every value i
 
 ## The Bible Library — fully offline
 
-Complete Arabic Bible (Smith–Van Dyke) with optional tashkeel — 31,101 verses fully vocalized. Two English translations bundled (ASV, KJV). Fast offline search with Arabic normalization. Arabic + English shown together, direction-aware.
+Complete Arabic Bible (Smith–Van Dyke), 31,102 verses, with optional tashkeel. Two English translations bundled (ASV, KJV). Fast offline search with Arabic normalization. Arabic + English shown together, direction-aware.
 
 ## Screenshots
 
@@ -67,7 +67,7 @@ Google Play availability is coming soon.
 
 ## Contact
 
-Questions, or want the app for your church? [info@arabicchristianmedia.com](mailto:info@arabicchristianmedia.com) — or the [contact form](https://arabicchristianmedia.com/contact/).
+Questions, or want the app for your church? Use **Share an idea** in the app, or reach us through the [contact form](https://arabicchristianmedia.com/contact/).
 
 ## Support Through Prayer
 
