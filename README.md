@@ -1,80 +1,51 @@
-
 # Arabic Christian Presenter
 
-**Your tablet is the broadcast. One tap puts the verse on the projector, the stream, or both — in Arabic and English, beautifully styled, over real NDI. Built by a pastor who preaches with it live, every service.**
+**Your tablet is the broadcast.** Arabic Christian Presenter puts Bible verses and worship songs on the projector, livestream, and stage — in Arabic, Franco-Arabic, and English — from an Android tablet or phone, over real NDI® and the web. No account, no subscription, and core presentation works offline on your church network.
 
-![Full-screen output — Romans 8:28 in Arabic and English](docs/screenshots/hero-full-romans-8-28.png)
+Built by a pastor who preaches with it live.
 
-> 📲 **Download v1.12.7 now** — get the signed APK from the [v1.12.7 release](https://github.com/ArabicChristianMedia/Arabic-Christian-Presenter/releases/tag/v1.12.7). Google Play availability is coming soon.
+> **Download:** [Latest release](https://github.com/ArabicChristianMedia/Arabic-Christian-Presenter/releases/latest) · **Requires Android 13 or newer** · [Website](https://arabicchristianmedia.com/) · [Features](https://arabicchristianmedia.com/features/) · [How it works](https://arabicchristianmedia.com/how-it-works/)
 
----
+## Why churches use it
 
-## Built for live. Trusted in the service.
+- **Arabic first, not Arabic added later.** Right-to-left text, optional tashkeel, Arabic search normalization, Franco-Arabic generated from Arabic, and English shown in the order your church needs.
+- **One tap puts it on air.** Prepare a sermon list, tap a verse or song slide, and step through the service. Selection and ON AIR are separate, so browsing never surprises the congregation.
+- **Two independent broadcast outputs.** Lower-third and Full-screen are separate NDI® sources with their own style, size, and frame rate, up to 1080p.
+- **Works with your existing setup.** Send NDI® to vMix, OBS, ProPresenter, or any NDI receiver; use `/full` and `/lower` as browser sources; give helpers `/remote` and the preacher `/stage` on any phone or computer browser.
+- **Bible and songs together.** Offline Arabic Bible (Smith–Van Dyke, with optional tashkeel), English ASV and KJV, sermon lists, worship-song libraries, fast search, and slide-by-slide presentation.
+- **Your songs stay yours.** Import song files you have the right to use — OpenLP, OpenSong, OpenLyrics, Quelea, text, and supported chord sheets. Keep separate local libraries for Arabic, youth, Christmas, children, or any ministry. Copy ProPresenter songs to a local library before editing; the ProPresenter source stays untouched.
+- **Design without a designer.** Lower and Full styles, fonts bundled for offline use, colours, glow, borders, backgrounds, transitions, and shareable style files. What you design is what NDI and HTTP show.
+- **Built to recover.** Presentation runs in a foreground service and restores the live state after Android kills the app process. Text reaches screens first; reconnecting browsers receive the current state.
 
-- **It stays on air.** Broadcasting runs as a foreground service: the server, both NDI senders, and the last live verse come back on their own after an OS kill.
-- **One tap, and the verse is live.** No menus to fight while you preach. A volunteer can run the service after one rehearsal.
-- **No internet at the venue. No account. No subscription.** Everything runs on your own Wi-Fi — fully offline, fully yours.
+## Start in five minutes
 
-## One tap. On air.
+1. Install the signed APK from the latest release and open the app.
+2. Open **Library**, choose a Bible book and chapter, and tap a verse.
+3. Press **ON AIR** and check the Lower or Full preview.
+4. Connect the output: add the tablet's Lower/Full NDI® source in vMix, OBS, or ProPresenter — or open the `/full` address shown in the app in a browser on the same Wi-Fi.
+5. Optional: open `/remote` on a helper's phone and `/stage` for the preacher.
 
-1. **Prepare** — share a note from Google Keep (or any Bible app); references become your sermon list.
-2. **Tap** — one tap puts the verse live.
-3. **Step** — arrow keys / a foot pedal step through the sermon in order.
+You do not need ProPresenter, an account, or internet at the venue for core presentation. A tablet, your Wi-Fi, and a projector or stream are enough to begin.
 
-## Two real NDI sources, plus the web
+## Languages your congregation actually reads
 
-- **Two genuine NDI® 6 sources, simultaneous and independent** — Lower and Full, each with its own style, resolution (up to 1080p, all 16:9), and frame rate. They appear under your device's name in NDI Studio Monitor, OBS, vMix, and any NDI receiver.
-- **HTTP overlays that match NDI** — `/lower` and `/full` as transparent browser sources, live and reconnect-safe.
-- **Your helpers run it with you** — anyone on the team opens `/remote` on their phone (trigger verses, step the sermon) or `/stage` (the preacher's view) in a browser. No app to install, no account.
+Show Arabic only, Arabic + Franco, Arabic + English, Franco + English, or all three. Each language has its own box, font, size, alignment, and order. Franco is generated from vocalized Arabic and can be overridden; typed or imported Franco is never restyled. Scripture is never machine-translated.
 
-## A design studio, not a template picker
+## ProPresenter, without giving up control
 
-Professionally designed styles for lower thirds and full shows — every value is yours: card, glow, borders, alignment, transitions, motion. 68 bundled font families (56 Arabic, 12 Latin), zero downloads, fully offline. Particle effects, motion-video backgrounds, your own looping MP4. Styles share as JSON.
+Connect to ProPresenter on your network to push Arabic/English/Franco channels, view stage current/next, sync song libraries, and copy songs locally for editing. Library identity follows the ProPresenter library, not a computer address that may change. Follow mode is navigation only and never puts anything ON AIR by itself.
 
-## The Bible Library — fully offline
+## Privacy and rights
 
-Complete Arabic Bible (Smith–Van Dyke), 31,102 verses, with optional tashkeel. Two English translations bundled (ASV, KJV). Fast offline search with Arabic normalization. Arabic + English shown together, direction-aware.
+Core presentation is local. Song libraries are imported by you; Arabic Christian Presenter does not bundle third-party worship-song databases. Only import and present material your church has the right to use. See the [Privacy Policy](https://arabicchristianmedia.com/privacy-policy-2/), [Terms](https://arabicchristianmedia.com/terms/), and [Legal information](https://arabicchristianmedia.com/legal/).
 
-## Screenshots
+## Support through prayer
 
-| | |
-|---|---|
-| ![Lower-third output](docs/screenshots/lower-romans-8-28.png) | ![Stage monitor](docs/screenshots/stage-romans-8-28.png) |
-| Lower-third output | Stage monitor — the preacher's view |
-| ![Remote control](docs/screenshots/remote-tablet.png) | ![The Library](docs/screenshots/app-library.png) |
-| Remote control from any browser | The Library — tap a verse to show it |
-| ![The Editor](docs/screenshots/app-editor.png) | ![Full-screen output — John 11:35](docs/screenshots/full-john-11-35.png) |
-| The Editor — design your own styles | Full-screen output — John 11:35 |
-
-All screenshots in [`docs/screenshots/`](docs/screenshots/).
-
-## Install
-
-Requires **Android 7.0+**.
-
-1. Download the signed APK from the [v1.12.7 release](https://github.com/ArabicChristianMedia/Arabic-Christian-Presenter/releases/tag/v1.12.7).
-2. Your phone will ask to allow installs from the browser — allow it (the APK comes straight from this page).
-3. Install, open, and pick your Bible languages in Setup.
-
-Google Play availability is coming soon.
-
-## Learn more
-
-- [Features](https://arabicchristianmedia.com/features/) — everything the app does
-- [How it works](https://arabicchristianmedia.com/how-it-works/) — the service workflow
-- [Comparison](https://arabicchristianmedia.com/comparison/) — how it compares with ProPresenter, OpenLP, Quelea, and the Arabic Bible apps
-- [arabicchristianmedia.com](https://arabicchristianmedia.com/) — the full site, in English and Arabic
-
-## Contact
-
-Questions, or want the app for your church? Use **Share an idea** in the app, or reach us through the [contact form](https://arabicchristianmedia.com/contact/).
-
-## Support Through Prayer
-
-Arabic Christian Presenter is built for churches and ministries, freely given for the work of the Kingdom. There is no donation link — the best way to support this project is to **pray for it**. Prayers are deeply appreciated.
+Arabic Christian Presenter is freely given for churches and ministries. There is no donation link; please pray for the project and for the churches it serves.
 
 *"Freely you have received; freely give." — Matthew 10:8*
 
----
+Questions or ideas: use **Share an idea** in the app or the [contact form](https://arabicchristianmedia.com/contact/).
 
-*NDI® is a registered trademark of Vizrt NDI AB; this project uses the NDI 6 runtime and is not affiliated with or endorsed by Vizrt.*
+---
+*NDI® is a registered trademark of Vizrt NDI AB. ProPresenter is a trademark of Renewed Vision; vMix is a trademark of StudioCoast; OBS is a trademark of the OBS Project/Wizards of OBS. Arabic Christian Presenter is independent and is not affiliated with or endorsed by them. See [ndi.video](https://ndi.video/).*
