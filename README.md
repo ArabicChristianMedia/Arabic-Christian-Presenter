@@ -49,3 +49,9 @@ Questions or ideas: use **Share an idea** in the app or the [contact form](https
 
 ---
 *NDI® is a registered trademark of Vizrt NDI AB. ProPresenter is a trademark of Renewed Vision; vMix is a trademark of StudioCoast; OBS is a trademark of the OBS Project/Wizards of OBS. Arabic Christian Presenter is independent and is not affiliated with or endorsed by them. See [ndi.video](https://ndi.video/).*
+## What's new in 1.21.2
+New here? Get the APK from the latest release at the top of this page and follow **Start in five minutes** above. No account is needed.
+
+- Franco-Arabic style controls in Full and Lower layouts, with better Franco box sizing and bold text.
+- Verse citations follow the selected source more reliably.
+- Service opens on Sermon, with Songs second; Legal and sharing are now together.
